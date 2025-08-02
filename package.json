@@ -5,6 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "bitcoin": "node bitcoin-server.js",
     "dev": "nodemon server.js",
     "test": "jest",
     "build": "webpack --mode production",
